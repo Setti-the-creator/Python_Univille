@@ -2,7 +2,7 @@ academico1 ={"nome": "Ana", "idade": 20, "curso": "Sistemas da
 informação"}
 academico2 = {"nome": "Maria", "idade": 22, "curso": "Engenharia
 de Software"}
-
+asdad
 print(academico1)
 print("Nome de academico1: " + academico1["nome"])
 
